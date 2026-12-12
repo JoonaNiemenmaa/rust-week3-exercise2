@@ -36,7 +36,7 @@ impl Country {
     }
 
     pub fn print(&self) {
-        println!("Country: {}", self.nimi);
+        println!("Name: {}", self.nimi);
         println!("Population: {}", self.väestö);
         println!("Army size: {}", self.armeijan_koko);
     }

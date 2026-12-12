@@ -9,6 +9,10 @@ impl Player {
         Player { country: country }
     }
 
+    pub fn get_country(&self) -> &Country {
+        &self.country
+    }
+
     pub fn inspect(&self) {
         println!("An inspection has been completed..");
         println!("Country information:");
