@@ -29,6 +29,10 @@ fn main() {
         }
     });
 
+    println!("| Inspection on your own nation? | y = yes | n = no |");
+
+    syöte.clear();
+
     io::stdin()
         .read_line(&mut syöte)
         .expect("Virhe luetessa syötevirtaa");
